@@ -2,9 +2,14 @@
     "9eaccdd5-b50b-45bc-bfe7-7f55830a5879": {
         "name": "Trusted Plugins Checker",
         "credits": "telegram: @shiro_okamoto",
+
         "versions": {
             "1.0.0": {
                 "hash": "6ddfcac6f935f94b363a67c0437c29a087bc43c7aa7637ab4c53936b0b7e1642"
+            },
+
+            "1.0.1": {
+                "hash": "cd0429b91cbd29671ea291c27ecb2fc1c02bd03a407e74fd112c2c0fb0c1045b"
             }
         }
     }
