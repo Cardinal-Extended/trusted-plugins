@@ -1,0 +1,1 @@
+<h3 align="center">В данном репозитории находится список доверенных плагинов для <a href="https://github.com/Cardinal-Extended/Cardinal-Extended">Cardinal Extended</a>.</h3>
